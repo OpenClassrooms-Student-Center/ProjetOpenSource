@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Application</title>
+    <!-- Bootstrap CSS (required for navbar and grid classes) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Roboto Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        /* Your provided CSS */
+        /* NavBar */
+        .navbar-inverse {
+            background-color: #273A5A;
+            border-color: #080808;
+        }
+        .navbar-inverse .navbar-brand {
+            color: #ffffff;
+            font-family: "Roboto", sans-serif;
+        }
+
+        /* Body */
+        body {
+            font-family: "Helvetica Neue",Helvetica,Arial,sans-serif;
+            font-size: 14px;
+            line-height: 1.42857143;
+            color: #333;
+            background-color: #ecf0f5;
+        }
+
+        /* Formulaire */
+        .jumbotron{
+            width: 60%;
+            margin-left: 20%;
+            margin-bottom: 30px;
+            color: inherit;
+            background-color: #ecf0f5;
+        }
+        .jumbotron .h1, .jumbotron h1 {
+            font-size: 45px;
+        }
+        .col-sm-6 .col-sm-offset-3{
+            background-color: white;
+            border-top: #273A5A 6px solid;
+        }
+
+        /* On enlève les HR*/
+        .form-group
+        {
+            margin-top: 25px;
+        }
+
+        .btn-warning {
+            color: #fff;
+            background-color: #42A5F5;
+            border-color: #e1e5ff;
+        }
+        .btn-warning:hover {
+            color: #fff;
+            background-color: #273A5A;
+            border-color: #e1e5ff;
+        }
+        .btn-warning.active, .btn-warning:active, .open>.dropdown-toggle.btn-warning {
+            color: #fff;
+            background-color: #273A5A;
+            border-color: #e1e5ff;
+        }
+
+        .col-sm-6.col-sm-offset-3 {
+            background-color: white;
+            padding: 2% 2% 2% 2%;
+            border-top: 4px #273A5A solid;
+            box-shadow: 0 5px 5px rgba(3, 3, 3, 0.175);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-inverse navbar-static-top">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="#">Your Brand</a>
+            </div>
+            <div id="navbar" class="navbar-collapse collapse">
+                <ul class="nav navbar-nav navbar-right">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Jumbotron Section -->
+        <div class="jumbotron">
+            <h1>Welcome to Our Application</h1>
+            <p>This is a simple form application with a modern design.</p>
+        </div>
+
+        <!-- Form Section -->
+        <div class="row">
+            <div class="col-sm-6 col-sm-offset-3">
+                <h2>Registration Form</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="firstName">First Name</label>
+                        <input type="text" class="form-control" id="firstName" placeholder="Enter your first name">
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" class="form-control" id="lastName" placeholder="Enter your last name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" class="form-control" id="password" placeholder="Enter your password">
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" class="form-control" id="confirmPassword" placeholder="Confirm your password">
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-warning btn-block">Register</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS (required for navbar toggle functionality) -->
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
